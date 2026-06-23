@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PITU-INTI - Información Básica del Producto</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e67e22;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #d35400;
+            border-bottom: 2px solid #e67e22;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .badge {
+            background-color: #e67e22;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .icon-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .icon-list li::before {
+            content: "🔸 ";
+            color: #e67e22;
+        }
+        /* Contenedor responsivo para el video */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+            padding-top: 30px; 
+            height: 0; 
+            overflow: hidden;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            background-color: #000;
+        }
+        .video-container iframe, .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Snack "PITU-INTI"</h1>
+        <div style="text-align: center;">
+            <span class="badge">Innovación Alimentaria Nativa</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN 1: DESCRIPCIÓN DEL PRODUCTO -->
+        <section id="descripcion">
+            <h2>1. Descripción General del Producto</h2>
+            <p><strong>PITU-INTI</strong> es un snack innovador y saludable en formato de chips crujientes, elaborado a base de <span class="highlight">pituca (Colocasia esculenta)</span> y sazonado con la selecta <span class="highlight">sal de Maras</span>[cite: 1]. El producto destaca por su fuerte identidad andino-amazónica, posicionándose como una alternativa natural, libre de octógonos y con un alto valor nutricional frente a los snacks ultraprocesados tradicionales del mercado[cite: 1].</p>
+        </section>
+
+        <!-- SECCIÓN ESPACIO PARA EL VIDEO -->
+        <section id="video-promocional">
+            <h2>Video Promocional</h2>
+            <div class="video-container">
+                <!-- Reemplaza el "src" con el enlace de tu video de YouTube/Vimeo o usa la etiqueta <video> si es local -->
+                <iframe src="https://www.youtube.com/embed/TU_CODIGO_DE_VIDEO_AQUÍ" title="Video de Producto PITU-INTI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: HISTORIA Y ORIGEN -->
+        <section id="historia">
+            <h2>2. Historia y Origen</h2>
+            <p>El concepto de <strong>PITU-INTI</strong> nace en las aulas de la <span class="highlight">Universidad Nacional de San Cristóbal de Huamanga (UNSCH)</span>, impulsado por un equipo de estudiantes de Economía dedicados a revalorizar los recursos nativos subutilizados del Perú[cite: 1]. Al identificar que el mercado de snacks en Ayacucho estaba saturado de opciones ultraprocesadas y con altos niveles de sodio, el equipo vio una oportunidad única en la <span class="highlight">pituca</span>, un tubérculo ancestral con un enorme potencial agrícola en las zonas de ceja de selva y valles interandinos, pero relegado a economías rurales marginales[cite: 1].</p>
+            <p>Con el objetivo de fusionar la riqueza de la Amazonía y los Andes, decidieron complementar las hojuelas crujientes de pituca con la milenaria <span class="highlight">sal de Maras</span>, un insumo gourmet altoandino extraído a más de 3,000 metros de altura en el Cusco[cite: 1]. El nombre comercial entrelaza el insumo principal ("Pitu") con el Dios Sol de los Incas ("Inti"), rindiendo homenaje a la identidad cultural, el origen natural y la energía que este de alimento busca transmitir al consumidor moderno[cite: 1].</p>
+        </section>
+
+        <!-- SECCIÓN 3: VALOR NUTRICIONAL -->
+        <section id="valor-nutricional">
+            <h2>3. Propiedades y Valor Nutricional</h2>
+            <p>A diferencia de los snacks convencionales a base de papa o maíz industrial, <strong>PITU-INTI</strong> se posiciona como una alternativa <span class="highlight">libre de octógonos</span> gracias a sus componentes naturales y un proceso de manufactura limpio[cite: 1].</p>
+            
+            <ul class="icon-list">
+                <li><span class="highlight">Carbohidratos de Digestión Lenta:</span> La pituca posee almidones complejos que brindan energía sostenida sin generar picos altos de glucosa en la sangre.[cite: 1]</li>
+                <li><span class="highlight">Aporte de Fibra Natural:</span> Favorece la digestión y promueve una mayor sensación de saciedad, ideal para el consumo entre comidas.[cite: 1]</li>
+                <li><span class="highlight">Minerales de la Sal de Maras:</span> Al evitar la sal común refinada, el snack incorpora más de 80 minerales esenciales y oligoelementos (como hierro, calcio, magnesio y zinc), con un menor contenido de cloruro de sodio.[cite: 1]</li>
+                <li><span class="highlight">Bajo en Grasas Saturadas:</span> El proceso técnico optimizado de fritura y escurrido asegura hojuelas secas, crujientes y sin excesos de aceite[cite: 1].</li>
+            </ul>
+        </section>
+    </main>
+
+</div>
+
+</body>
+</html>
